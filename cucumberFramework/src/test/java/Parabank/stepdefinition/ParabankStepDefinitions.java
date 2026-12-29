@@ -253,7 +253,30 @@ public class ParabankStepDefinitions {
 			System.out.println("Passed");
 		}
 		
-		
+		@Given("que ingreso a la página de registro")
+		public void que_ingreso_a_la_página_de_registro() {
+		    // Write code here that turns the phrase above into concrete actions
+		    throw new io.cucumber.java.PendingException();
+		}
+
+		@When("completo el formulario con datos válidos")
+		public void completo_el_formulario_con_datos_válidos() {
+		    // Write code here that turns the phrase above into concrete actions
+		    throw new io.cucumber.java.PendingException();
+		}
+
+		@When("hacer click en el botón Register")
+		public void hacer_click_en_el_botón_register() {
+		    // Write code here that turns the phrase above into concrete actions
+		    throw new io.cucumber.java.PendingException();
+		}
+
+		@Then("debería visualizar un mensaje de registro exitoso")
+		public void debería_visualizar_un_mensaje_de_registro_exitoso() {
+		    // Write code here that turns the phrase above into concrete actions
+		    throw new io.cucumber.java.PendingException();
+		}
+
 		
 		
 }
